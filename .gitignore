@@ -1,0 +1,9 @@
+# Secrets et environnement local
+.env
+.venv/
+# Fichiers générés par Python et pytest
+__pycache__/
+.pytest_cache/
+# Rapports d'import (un nouveau à chaque passage) : on ne garde que le dossier
+rapports/*
+!rapports/.gitkeep
